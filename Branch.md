@@ -6,4 +6,4 @@
 ***
 ### Branch Naming
 - **feature/{기능} 형식**
-- 예시 : `feature/Login, feature/Chart`
+- 예시 : `feature/Login, feature/getList`
